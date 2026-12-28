@@ -1,6 +1,6 @@
 <img src="immagini/testata.svg" alt="Filippo Poian. Se una cosa mi serve, provo a farmela." width="100%">
 
-Lavoro alla **Think.to.it**. Nel tempo libero costruisco quello che mi serve: a volte è un'app, a volte un gestionale, a volte una cassa acustica in multistrato.
+Lavoro alla **Think.to.it** e studio Informatica all'Università di Camerino. Nel tempo libero costruisco quello che mi serve: a volte è un'app, a volte un gestionale, a volte una cassa acustica in multistrato.
 
 ### Fatte per me
 
